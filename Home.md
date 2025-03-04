@@ -1,7 +1,7 @@
 ```
 Author: dheerubhai-101
 Branch: example-task
-Commit: e923ee4a8725400dd2ba643b10578048d1fd24d8
+Commit: a82f9d3f6fcc0521a480c3d439aaa2f29747052a
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -14,18 +14,19 @@ Commit: e923ee4a8725400dd2ba643b10578048d1fd24d8
 |  |  | Fortune telling checks out for you in spring | ✅ |
 |  |  | Fortune telling checks out for me in autumn | ✅ |
 | Homework 3 | Guessing game | Build binary | ✅ |
-|  |  | Guess 1 out of 1 numbers | ❌ |
+|  |  | Guess 1 out of 1 numbers | ✅ |
+|  |  | Guess after some searching | ❌ |
 
 # Encountered errors
 
-<details><summary><b>Homework 3 | Guessing game | Guess 1 out of 1 numbers</b></summary>
+<details><summary><b>Homework 3 | Guessing game | Guess after some searching</b></summary>
 
 
 **`Status code`** 13
 
 **`Input`**
 ```
-echo 1 1 1 | ./guessing_game
+echo 1 1 0 2 1 | ./guessing_game
 ```
 
 **`Output mismatch`**
@@ -34,13 +35,16 @@ echo 1 1 1 | ./guessing_game
 
 +++ Expected output
 
-@@ -3,4 +3,4 @@
+@@ -3,6 +3,6 @@
 
  Please provide the smallest number:
  Please provide the largest number:
  I've generated a number. Try to guess it!
--Please provide the next guess:You've done it! You guessed the number 1 in 1 guesses!
-+Please provide the next guess: You've done it! You guessed the number 1 in 1 guesses!
+-Please provide the next guess:Your number is too small. Try again!
+-Please provide the next guess:Your number is too big. Try again!
++Please provide the next guess: Your number is too small. Try again!
++Please provide the next guess: Your number is too big. Try again!
+ Please provide the next guess: You've done it! You guessed the number 1 in 3 guesses!
 
 ```
 
@@ -51,7 +55,9 @@ I will generate a number and you will guess it!
 Please provide the smallest number:
 Please provide the largest number:
 I've generated a number. Try to guess it!
-Please provide the next guess:You've done it! You guessed the number 1 in 1 guesses!
+Please provide the next guess:Your number is too small. Try again!
+Please provide the next guess:Your number is too big. Try again!
+Please provide the next guess: You've done it! You guessed the number 1 in 3 guesses!
 ```
 
 
