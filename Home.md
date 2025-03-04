@@ -1,7 +1,7 @@
 ```
 Author: dheerubhai-101
 Branch: example-task
-Commit: 2d27d061c83a2eeccf7510756d119e159b89a9d3
+Commit: 12a25b3c65286d9268a053d911f27c763fd2b825
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -14,18 +14,19 @@ Commit: 2d27d061c83a2eeccf7510756d119e159b89a9d3
 |  |  | Fortune telling checks out for you in spring | ✅ |
 |  |  | Fortune telling checks out for me in autumn | ✅ |
 | Homework 3 | Guessing game | Build binary | ✅ |
-|  |  | Guess 1 out of 1 numbers | ❌ |
+|  |  | Guess 1 out of 1 numbers | ✅ |
+|  |  | Guess after some searching | ❌ |
 
 # Encountered errors
 
-<details><summary><b>Homework 3 | Guessing game | Guess 1 out of 1 numbers</b></summary>
+<details><summary><b>Homework 3 | Guessing game | Guess after some searching</b></summary>
 
 
 **`Status code`** 13
 
 **`Input`**
 ```
-echo 1 1 1 | ./guessing_game
+echo 1 1 0 2 1 | ./guessing_game
 ```
 
 **`Output mismatch`**
@@ -34,16 +35,16 @@ echo 1 1 1 | ./guessing_game
 
 +++ Expected output
 
-@@ -1,6 +1,6 @@
+@@ -3,6 +3,6 @@
 
- Welcome to the GUESSING GAME!
- I will generate a number and you will guess it!
--Please provide the smallest number: 
-+Please provide the smallest number:
+ Please provide the smallest number:
  Please provide the largest number:
  I've generated a number. Try to guess it!
--Please provide the next guess:You've done it! You guessed the number 1 in 1 guesses!
-+Please provide the next guess: You've done it! You guessed the number 1 in 1 guesses!
+-Please provide the next guess:Your number is too small. Try again!
++Please provide the next guess: Your number is too small. Try again!
+ Please provide the next guess: Your number is too big. Try again!
+-Please provide the next guess:  You've done it! You guessed the number 1 in 3 guesses!
++Please provide the next guess: You've done it! You guessed the number 1 in 3 guesses!
 
 ```
 
@@ -51,10 +52,12 @@ echo 1 1 1 | ./guessing_game
 ```
 Welcome to the GUESSING GAME!
 I will generate a number and you will guess it!
-Please provide the smallest number: 
+Please provide the smallest number:
 Please provide the largest number:
 I've generated a number. Try to guess it!
-Please provide the next guess:You've done it! You guessed the number 1 in 1 guesses!
+Please provide the next guess:Your number is too small. Try again!
+Please provide the next guess: Your number is too big. Try again!
+Please provide the next guess:  You've done it! You guessed the number 1 in 3 guesses!
 ```
 
 
